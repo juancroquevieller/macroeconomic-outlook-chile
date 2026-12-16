@@ -853,9 +853,13 @@
     [
       "2026-10-01",
       337.511
+    ],
+    [
+      "2026-11-01",
+      336.04
     ]
   ],
-  "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+  "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
   "publisher": "BLS",
   "unit": "Index, 1982-84=100",
   "frequency": "MONTHLY",
@@ -869,13 +873,13 @@
     {
       "source": "BLS",
       "status": "ok",
-      "latest": "2026-10-01"
+      "latest": "2026-11-01"
     },
     {
       "source": "BLS via FRED",
       "status": "ok",
-      "latest": "2026-10-01"
+      "latest": "2026-11-01"
     }
   ],
-  "cross_checked_observations": 213
+  "cross_checked_observations": 214
 }

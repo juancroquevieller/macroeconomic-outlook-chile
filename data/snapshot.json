@@ -1051,7 +1051,7 @@
           137.209811293772
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Índice de actividad del comercio al por menor, INE (prom 2018=100)",
       "key": "retail",
       "label": "Real retail sales",
@@ -1682,7 +1682,7 @@
           171.520838916819
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Índice de actividad del comercio al por menor, durables, INE (prom 2018=100)",
       "key": "durables",
       "label": "Durable retail sales",
@@ -2313,7 +2313,7 @@
           129.813924083861
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Índice de actividad del comercio al por menor, no durables, INE (prom 2018=100)",
       "key": "nondurables",
       "label": "Non-durable retail sales",
@@ -3138,9 +3138,13 @@
         [
           "2026-10-01",
           114.13
+        ],
+        [
+          "2026-11-01",
+          114.77
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Serie Empalmada IPC Diciembre 2009 a la fecha, base 2023 = 100",
       "key": "cpi",
       "label": "Consumer prices",
@@ -47361,9 +47365,53 @@
         [
           "2026-12-01",
           1034.97
+        ],
+        [
+          "2026-12-02",
+          1031.93
+        ],
+        [
+          "2026-12-03",
+          1024.61
+        ],
+        [
+          "2026-12-04",
+          1026.1
+        ],
+        [
+          "2026-12-07",
+          1035.9
+        ],
+        [
+          "2026-12-09",
+          1028.39
+        ],
+        [
+          "2026-12-10",
+          1024.18
+        ],
+        [
+          "2026-12-11",
+          1029.09
+        ],
+        [
+          "2026-12-14",
+          1031.2
+        ],
+        [
+          "2026-12-15",
+          1030.7
+        ],
+        [
+          "2026-12-16",
+          1023.86
+        ],
+        [
+          "2026-12-17",
+          1009.79
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Tipo de cambio nominal (dólar observado $CLP/USD)\\ tipo de cambio \\ precio \\ diario \\ BCCh",
       "key": "fx",
       "label": "CLP per USD",
@@ -77136,9 +77184,53 @@
         [
           "2026-12-01",
           4.5
+        ],
+        [
+          "2026-12-02",
+          4.5
+        ],
+        [
+          "2026-12-03",
+          4.5
+        ],
+        [
+          "2026-12-04",
+          4.5
+        ],
+        [
+          "2026-12-07",
+          4.5
+        ],
+        [
+          "2026-12-09",
+          4.5
+        ],
+        [
+          "2026-12-10",
+          4.5
+        ],
+        [
+          "2026-12-11",
+          4.5
+        ],
+        [
+          "2026-12-14",
+          4.5
+        ],
+        [
+          "2026-12-15",
+          4.5
+        ],
+        [
+          "2026-12-16",
+          4.75
+        ],
+        [
+          "2026-12-17",
+          4.75
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Tasa de política monetaria (TPM) (porcentaje)",
       "key": "tpm",
       "label": "Monetary policy rate",
@@ -78367,9 +78459,13 @@
         [
           "2026-11-01",
           3.5
+        ],
+        [
+          "2026-12-01",
+          3.3
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Expectativas de inflación en 11 meses (variación 12 meses, mediana)",
       "key": "eee_inflation",
       "label": "Expected inflation in 11 months",
@@ -79670,9 +79766,13 @@
         [
           "2026-11-01",
           0.9
+        ],
+        [
+          "2026-12-01",
+          -0.1
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Expectativas PIB (variaciones 12 meses), en el trimestre calendario de la encuesta, mediana",
       "key": "eee_gdp",
       "label": "Expected current-quarter GDP growth",
@@ -80113,9 +80213,13 @@
         [
           "2026-11-01",
           1.6
+        ],
+        [
+          "2026-12-01",
+          0.3
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Expectativas PIB No Minero, en el trimestre calendario de la encuesta",
       "key": "eee_nonmining",
       "label": "Expected current-quarter non-mining growth",
@@ -81232,9 +81336,13 @@
         [
           "2026-10-01",
           50.0
+        ],
+        [
+          "2026-11-01",
+          50.8250825082508
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "IMCE:  Comercio   ",
       "key": "confidence",
       "label": "Commerce confidence",
@@ -81741,7 +81849,7 @@
           51309.7521565613
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "PIB, volumen a precios del año anterior encadenado, referencia 2018 (miles de millones de pesos encadenados)",
       "key": "gdp",
       "label": "Total GDP",
@@ -82249,7 +82357,7 @@
           3112.00690065764
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "PIB minería, volumen a precios del año anterior encadenado, referencia 2018 (miles de millones de pesos encadenados)",
       "key": "mining",
       "label": "Mining GDP",
@@ -82757,7 +82865,7 @@
           49295.9829316977
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "PIB no minero, volumen a precios del año anterior encadenado, referencia 2018 (miles de millones de pesos encadenados)",
       "key": "nonmining",
       "label": "Non-mining GDP",
@@ -83265,7 +83373,7 @@
           2709.51646921131
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Consumo bienes durables, a precios constantes serie empalmada, referencia 2018  (miles de millones de pesos encadenados)",
       "key": "consumption_durable",
       "label": "Durable goods consumption",
@@ -83773,7 +83881,7 @@
           13585.0601808355
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Consumo bienes no durables, a precios constantes serie empalmada, referencia 2018  (miles de millones de pesos encadenados)",
       "key": "consumption_nondurable",
       "label": "Non-durable goods consumption",
@@ -85269,7 +85377,7 @@
           116.918598871903
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Imacec no minero, serie empalmada (Indice 2018=100)",
       "key": "imacec",
       "label": "Non-mining IMACEC",
@@ -87245,7 +87353,7 @@
           111.936651601969
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Índice de tipo de cambio real - TCR (promedio 1986=100)",
       "key": "tcr",
       "label": "Real exchange rate",
@@ -88061,7 +88169,7 @@
           9.97653277521332
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Tasa de desocupación, total | No Ajustada | INE | Mensual | Porcentaje",
       "key": "unemployment",
       "label": "Unemployment",
@@ -88877,7 +88985,7 @@
           10.387287700340002
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Fuerza de trabajo, total | No Ajustada | INE | Mensual | Miles de Personas",
       "key": "workforce",
       "label": "Workforce",
@@ -89693,7 +89801,7 @@
           16.710681000469002
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Población de 15 años y más, INE ",
       "key": "population",
       "label": "Working-age population",
@@ -89710,7 +89818,7 @@
       "rows": [
         [
           "2018-01-01",
-          3383.58265721102
+          3383.58265721101
         ],
         [
           "2018-02-01",
@@ -89718,23 +89826,23 @@
         ],
         [
           "2018-03-01",
-          3583.1253101229004
+          3583.12531012289
         ],
         [
           "2018-04-01",
-          3431.89674338362
+          3431.89674338363
         ],
         [
           "2018-05-01",
-          3531.8267308665204
+          3531.82673086651
         ],
         [
           "2018-06-01",
-          3421.3304999903303
+          3421.33049999034
         ],
         [
           "2018-07-01",
-          3323.4917576661
+          3323.49175766611
         ],
         [
           "2018-08-01",
@@ -89774,15 +89882,15 @@
         ],
         [
           "2019-05-01",
-          3732.7019170777403
+          3732.70191707775
         ],
         [
           "2019-06-01",
-          3499.40800216946
+          3499.40800216947
         ],
         [
           "2019-07-01",
-          3457.80917237239
+          3457.80917237238
         ],
         [
           "2019-08-01",
@@ -89790,7 +89898,7 @@
         ],
         [
           "2019-09-01",
-          3451.96827259897
+          3451.96827259898
         ],
         [
           "2019-10-01",
@@ -89798,11 +89906,11 @@
         ],
         [
           "2019-11-01",
-          3408.67014637929
+          3408.67014637928
         ],
         [
           "2019-12-01",
-          4694.4751703355305
+          4694.47517033554
         ],
         [
           "2020-01-01",
@@ -89838,7 +89946,7 @@
         ],
         [
           "2020-09-01",
-          4121.96300264273
+          4121.96300264274
         ],
         [
           "2020-10-01",
@@ -89846,7 +89954,7 @@
         ],
         [
           "2020-11-01",
-          4441.61349790381
+          4441.6134979038
         ],
         [
           "2020-12-01",
@@ -89858,19 +89966,19 @@
         ],
         [
           "2021-02-01",
-          4124.71555358858
+          4124.71555358857
         ],
         [
           "2021-03-01",
-          4527.46184267732
+          4527.4618426773295
         ],
         [
           "2021-04-01",
-          4028.03240036119
+          4028.03240036118
         ],
         [
           "2021-05-01",
-          5269.49193404967
+          5269.491934049661
         ],
         [
           "2021-06-01",
@@ -89878,11 +89986,11 @@
         ],
         [
           "2021-07-01",
-          5289.3433877229
+          5289.34338772289
         ],
         [
           "2021-08-01",
-          5379.8392691709105
+          5379.8392691709205
         ],
         [
           "2021-09-01",
@@ -89894,11 +90002,11 @@
         ],
         [
           "2021-11-01",
-          5600.839533670481
+          5600.83953367047
         ],
         [
           "2021-12-01",
-          6949.820624386411
+          6949.8206243864
         ],
         [
           "2022-01-01",
@@ -89914,19 +90022,19 @@
         ],
         [
           "2022-04-01",
-          5298.4275857680705
+          5298.4275857680805
         ],
         [
           "2022-05-01",
-          5519.79264896982
+          5519.79264896981
         ],
         [
           "2022-06-01",
-          5177.50603158884
+          5177.50603158883
         ],
         [
           "2022-07-01",
-          5311.808361066871
+          5311.80836106688
         ],
         [
           "2022-08-01",
@@ -89934,27 +90042,27 @@
         ],
         [
           "2022-09-01",
-          5217.90220249769
+          5217.90220249768
         ],
         [
           "2022-10-01",
-          5681.96814626657
+          5681.96814626659
         ],
         [
           "2022-11-01",
-          5488.66109247105
+          5488.66109247102
         ],
         [
           "2022-12-01",
-          6947.614369576149
+          6947.61436957614
         ],
         [
           "2023-01-01",
-          5286.98470657324
+          5286.98470657325
         ],
         [
           "2023-02-01",
-          5100.5711493054705
+          5100.57114930545
         ],
         [
           "2023-03-01",
@@ -89966,7 +90074,7 @@
         ],
         [
           "2023-05-01",
-          5564.301940164631
+          5564.30194016462
         ],
         [
           "2023-06-01",
@@ -89974,11 +90082,11 @@
         ],
         [
           "2023-07-01",
-          5310.568849789191
+          5310.568849789201
         ],
         [
           "2023-08-01",
-          5279.160678703331
+          5279.16067870331
         ],
         [
           "2023-09-01",
@@ -89986,15 +90094,15 @@
         ],
         [
           "2023-10-01",
-          5631.16450854742
+          5631.16450854741
         ],
         [
           "2023-11-01",
-          5537.55155023545
+          5537.55155023543
         ],
         [
           "2023-12-01",
-          7042.07220889908
+          7042.07220889907
         ],
         [
           "2024-01-01",
@@ -90002,7 +90110,7 @@
         ],
         [
           "2024-02-01",
-          5475.301285634139
+          5475.30128563412
         ],
         [
           "2024-03-01",
@@ -90014,11 +90122,11 @@
         ],
         [
           "2024-05-01",
-          5689.21813864116
+          5689.218138641179
         ],
         [
           "2024-06-01",
-          5570.76925758526
+          5570.76925758525
         ],
         [
           "2024-07-01",
@@ -90026,19 +90134,19 @@
         ],
         [
           "2024-08-01",
-          5699.35603825588
+          5699.3560382559
         ],
         [
           "2024-09-01",
-          5536.710536971091
+          5536.7105369711
         ],
         [
           "2024-10-01",
-          5970.79015519698
+          5970.790155197
         ],
         [
           "2024-11-01",
-          5929.06539225655
+          5929.06539225653
         ],
         [
           "2024-12-01",
@@ -90054,19 +90162,19 @@
         ],
         [
           "2025-03-01",
-          6333.14962804549
+          6333.14962804548
         ],
         [
           "2025-04-01",
-          5958.042878006
+          5958.04287800599
         ],
         [
           "2025-05-01",
-          6120.4120249271
+          6120.41202492709
         ],
         [
           "2025-06-01",
-          5999.336231461551
+          5999.33623146154
         ],
         [
           "2025-07-01",
@@ -90078,54 +90186,58 @@
         ],
         [
           "2025-09-01",
-          5953.18806068578
+          5953.18806068575
         ],
         [
           "2025-10-01",
-          6519.505584600181
+          6519.505584600171
         ],
         [
           "2025-11-01",
-          6377.39072856492
+          6377.39072856491
         ],
         [
           "2025-12-01",
-          7929.99429406321
+          7929.99429406319
         ],
         [
           "2026-01-01",
-          6284.455461107561
+          6284.45546110755
         ],
         [
           "2026-02-01",
-          5984.3859840959
+          5984.385984095909
         ],
         [
           "2026-03-01",
-          6639.62135623085
+          6639.96199720982
         ],
         [
           "2026-04-01",
-          6209.6337166332305
+          6209.6337166332205
         ],
         [
           "2026-05-01",
-          6453.63567200737
+          6453.63567200736
         ],
         [
           "2026-06-01",
-          6336.497086380929
+          6336.49708638095
         ],
         [
           "2026-07-01",
-          6230.03120790268
+          6230.2832371132
         ],
         [
           "2026-08-01",
-          6403.40161431683
+          6401.603029550731
+        ],
+        [
+          "2026-09-01",
+          6382.01225534039
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Total \\ Comercio minorista, ventas nominales por desglose de actividad económica, comercio , Indicador de Ventas por Estrato (IVE) \\ BCCh \\ Mensual \\ Millones de pesos chilenos",
       "key": "retail_value",
       "label": "Retail sales",
@@ -91243,9 +91355,13 @@
         [
           "2026-10-01",
           59.8039215686275
+        ],
+        [
+          "2026-11-01",
+          59.4059405940594
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "IMCE: Comercio, Expectativas, Ventas",
       "key": "sales_expectations",
       "label": "Commerce sales expectations",
@@ -91674,14 +91790,18 @@
         ],
         [
           "2026-08-01",
-          437.966629629175
+          438.21492807496
         ],
         [
           "2026-09-01",
-          423.291675274104
+          422.029812463845
+        ],
+        [
+          "2026-10-01",
+          603.567778577988
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Comercio Minorista | Índice de ventas online del comercio minorista  | BCCh| Mensual | Índice",
       "key": "online_all",
       "label": "Total retail",
@@ -92110,14 +92230,18 @@
         ],
         [
           "2026-08-01",
-          13.1350021738672
+          13.1318772465564
         ],
         [
           "2026-09-01",
-          12.8167262483855
+          12.7210900224475
+        ],
+        [
+          "2026-10-01",
+          16.8850817075915
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Comercio Minorista | Penetración de ventas online mensual  | BCCh| Mensual | Porcentaje",
       "key": "penetration_all",
       "label": "Total retail",
@@ -92546,14 +92670,18 @@
         ],
         [
           "2026-08-01",
-          2296.73725514738
+          2296.916968034
         ],
         [
           "2026-09-01",
-          2158.09907557288
+          2162.91701998454
+        ],
+        [
+          "2026-10-01",
+          2664.3814595871
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Supermercados | Índice de ventas online del comercio minorista  | BCCh| Mensual | Índice",
       "key": "online_supermarkets",
       "label": "Supermarkets",
@@ -92986,10 +93114,14 @@
         ],
         [
           "2026-09-01",
-          9.95104335312038
+          9.94834914927907
+        ],
+        [
+          "2026-10-01",
+          11.5819423779316
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Supermercados | Penetración de ventas online mensual  | BCCh| Mensual | Porcentaje",
       "key": "penetration_supermarkets",
       "label": "Supermarkets",
@@ -93418,14 +93550,18 @@
         ],
         [
           "2026-08-01",
-          209.846365138639
+          209.925955419594
         ],
         [
           "2026-09-01",
-          195.605350074605
+          194.674165325776
+        ],
+        [
+          "2026-10-01",
+          416.551699036296
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Grandes tiendas  | Índice de ventas online del comercio minorista  | BCCh| Mensual | Índice",
       "key": "online_department",
       "label": "Department & home-improvement stores",
@@ -93854,14 +93990,18 @@
         ],
         [
           "2026-08-01",
-          14.7215547032825
+          14.7045635886243
         ],
         [
           "2026-09-01",
-          14.3346682508892
+          14.2143628450254
+        ],
+        [
+          "2026-10-01",
+          25.1737605475546
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Grandes tiendas  | Penetración de ventas online mensual | BCCh| Mensual | Porcentaje",
       "key": "penetration_department",
       "label": "Department & home-improvement stores",
@@ -94290,14 +94430,18 @@
         ],
         [
           "2026-08-01",
-          322.878910361798
+          323.643508058418
         ],
         [
           "2026-09-01",
-          298.279387065203
+          294.844464121208
+        ],
+        [
+          "2026-10-01",
+          467.622003568231
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Vestuario, calzado y eq. Doméstico | Índice de ventas online del comercio minorista  | BCCh| Mensual | Índice",
       "key": "online_specialists",
       "label": "Apparel, footwear & household specialists",
@@ -94726,14 +94870,18 @@
         ],
         [
           "2026-08-01",
-          14.7500132023546
+          14.751987030186
         ],
         [
           "2026-09-01",
-          13.7437696206327
+          13.737149082082
+        ],
+        [
+          "2026-10-01",
+          19.7198823863484
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Vestuario, calzado y eq. Doméstico| Penetración de ventas online mensual  | BCCh| Mensual | Porcentaje",
       "key": "penetration_specialists",
       "label": "Apparel, footwear & household specialists",
@@ -95162,14 +95310,18 @@
         ],
         [
           "2026-08-01",
-          587.182977612827
+          587.185702771322
         ],
         [
           "2026-09-01",
-          583.177551462174
+          576.667545141877
+        ],
+        [
+          "2026-10-01",
+          711.842562447523
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Plataformas de venta online | Índice de ventas online del comercio minorista  | BCCh| Mensual | Índice",
       "key": "online_platforms",
       "label": "Online platforms",
@@ -95603,9 +95755,13 @@
         [
           "2026-09-01",
           100.0
+        ],
+        [
+          "2026-10-01",
+          100.0
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Plataformas de venta online mensual | Penetración de ventas online mensual  | BCCh| Mensual | Porcentaje",
       "key": "penetration_platforms",
       "label": "Online platforms",
@@ -96034,14 +96190,18 @@
         ],
         [
           "2026-08-01",
-          339.099920528057
+          339.546843017189
         ],
         [
           "2026-09-01",
-          344.143395271098
+          345.826681810561
+        ],
+        [
+          "2026-10-01",
+          447.398180754692
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Resto minoristas | Índice de ventas online del comercio minorista  | BCCh| Mensual | Índice",
       "key": "online_other",
       "label": "Other retailers",
@@ -96470,14 +96630,18 @@
         ],
         [
           "2026-08-01",
-          7.20518915025695
+          7.20781823347765
         ],
         [
           "2026-09-01",
-          7.16190648024748
+          7.11991296368032
+        ],
+        [
+          "2026-10-01",
+          8.97966619170337
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Resto minoristas | Penetración de ventas online mensual  | BCCh| Mensual | Porcentaje",
       "key": "penetration_other",
       "label": "Other retailers",
@@ -97345,9 +97509,13 @@
         [
           "2026-10-01",
           337.511
+        ],
+        [
+          "2026-11-01",
+          336.04
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "publisher": "BLS",
       "unit": "Index, 1982-84=100",
       "frequency": "MONTHLY",
@@ -97361,15 +97529,15 @@
         {
           "source": "BLS",
           "status": "ok",
-          "latest": "2026-10-01"
+          "latest": "2026-11-01"
         },
         {
           "source": "BLS via FRED",
           "status": "ok",
-          "latest": "2026-10-01"
+          "latest": "2026-11-01"
         }
       ],
-      "cross_checked_observations": 213
+      "cross_checked_observations": 214
     },
     "imacec_total": {
       "rows": [
@@ -98854,7 +99022,7 @@
           112.984156620211
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Imacec empalmado, serie original (índice 2018=100)",
       "key": "imacec_total",
       "id": "F032.IMC.IND.Z.Z.EP18.Z.Z.0.M",
@@ -100349,7 +100517,7 @@
           88.4234296950944
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Imacec minero, serie empalmada (Indice 2018=100)",
       "key": "imacec_mining",
       "id": "F032.IMC.IND.Z.Z.EP18.03.Z.0.M",
@@ -101844,7 +102012,7 @@
           119.652741846236
         ]
       ],
-      "retrieved_at": "2026-12-01T16:23:28.650896+00:00",
+      "retrieved_at": "2026-12-16T22:14:42.759204+00:00",
       "source_title": "Imacec comercio, serie original (índice 2018=100)",
       "key": "imacec_commerce",
       "id": "F032.IMC.IND.Z.Z.EP18.COM.Z.0.M",
@@ -101857,7 +102025,7 @@
       "source_url": "https://si3.bcentral.cl/siete/ES/Siete/Cuadro/CAP_CCNN/MN_CCNN76/CCNN2018_IMACEC_01_A?idSerie=F032.IMC.IND.Z.Z.EP18.COM.Z.0.M"
     }
   },
-  "last_attempt": "2026-12-01T16:23:28.650896+00:00",
+  "last_attempt": "2026-12-16T22:14:42.759204+00:00",
   "failures": [],
-  "last_success": "2026-12-01T16:23:28.650896+00:00"
+  "last_success": "2026-12-16T22:14:42.759204+00:00"
 }
